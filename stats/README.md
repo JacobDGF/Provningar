@@ -8,17 +8,17 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 **Filen är genererad.** Ändringar här skrivs över vid nästa körning; räkningen ändras i
 `collector/worker.js` och i `src/lib/analytics.ts`.
 
-## Senaste 30 dygnen (t.o.m. 2026-11-28)
+## Senaste 30 dygnen (t.o.m. 2026-11-29)
 
 | Besök | Sidvisningar | Till anmälan |
 | ----- | ------------ | ------------ |
-| 639 | 880 | 37 |
+| 86 | 328 | 36 |
 
 ### Per dygn
 
 | Dygn | Besök | Sidvisningar | Till anmälan |
 | ---- | ----- | ------------ | ------------ |
-| 2026-11-28 | 1 | 4 | 0 |
+| 2026-11-28 | 1 | 5 | 0 |
 | 2026-11-27 | 2 | 11 | 1 |
 | 2026-11-26 | 5 | 18 | 3 |
 | 2026-11-25 | 1 | 2 | 0 |
@@ -46,13 +46,12 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 | 2026-11-02 | 2 | 100 | 1 |
 | 2026-11-01 | 2 | 4 | 2 |
 | 2026-10-31 | 3 | 13 | 0 |
-| 2026-10-30 | 553 | 553 | 1 |
 
 ### Flikar
 
 | Namn | Antal |
 | ---- | ----- |
-| Upptäck | 731 |
+| Upptäck | 179 |
 | Mina prövningar | 42 |
 | Community | 41 |
 | AI-prövning | 30 |
@@ -63,8 +62,8 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 
 | Namn | Antal |
 | ---- | ----- |
-| Prövning öppnad | 112 |
-| Till anmälan | 37 |
+| Prövning öppnad | 110 |
+| Till anmälan | 36 |
 | AI-fråga ställd | 6 |
 | Bevakning skapad | 2 |
 | Prövning sparad | 2 |
@@ -74,8 +73,8 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 
 | Namn | Antal |
 | ---- | ----- |
-| Stockholm | 51 |
-| Sollentuna | 25 |
+| Stockholm | 49 |
+| Sollentuna | 24 |
 | Södertälje | 19 |
 | Örebro | 11 |
 | Laholm | 10 |
@@ -89,8 +88,8 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 
 | Namn | Antal |
 | ---- | ----- |
-| Flera ämnen | 33 |
-| Matematik | 30 |
+| Flera ämnen | 32 |
+| Matematik | 29 |
 | Engelska | 16 |
 | Fysik | 14 |
 | Kemi | 11 |
@@ -108,4 +107,4 @@ besök går inte att skilja åt ens i råtabellen, och "besök" räknas en gång
 webbläsarsession utan något som följer med till nästa. Statistiken finns bara för dem som
 sagt ja i appens samtyckesruta.
 
-<sub>Uppdaterad 2026-11-28T10:35:31.135Z.</sub>
+<sub>Uppdaterad 2026-11-29T10:36:23.866Z.</sub>
