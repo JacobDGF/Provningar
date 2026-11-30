@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-11-29T10:36:23.866Z",
+  "uppdaterad": "2026-11-30T11:48:58.598Z",
   "dagar": {
     "2026-09-11": {
       "besök": 4,
@@ -1845,6 +1845,37 @@
         "SVESVE01": 2,
         "Varierar": 1
       }
+    },
+    "2026-11-29": {
+      "besök": 2,
+      "sidvisningar": {
+        "/community": 2,
+        "/discover": 8,
+        "/exams": 1
+      },
+      "händelser": {
+        "Kalenderfil hämtad": 1,
+        "Prövning öppnad": 1
+      },
+      "kommuner": {
+        "Sollentuna": 2
+      },
+      "ämnen": {
+        "Flera ämnen": 1
+      },
+      "kurser": {
+        "Varierar": 2
+      }
+    },
+    "2026-11-30": {
+      "besök": 1,
+      "sidvisningar": {
+        "/discover": 1
+      },
+      "händelser": {},
+      "kommuner": {},
+      "ämnen": {},
+      "kurser": {}
     }
   }
 }
