@@ -8,16 +8,17 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 **Filen är genererad.** Ändringar här skrivs över vid nästa körning; räkningen ändras i
 `collector/worker.js` och i `src/lib/analytics.ts`.
 
-## Senaste 30 dygnen (t.o.m. 2026-11-30)
+## Senaste 30 dygnen (t.o.m. 2026-12-01)
 
 | Besök | Sidvisningar | Till anmälan |
 | ----- | ------------ | ------------ |
-| 86 | 327 | 36 |
+| 85 | 324 | 34 |
 
 ### Per dygn
 
 | Dygn | Besök | Sidvisningar | Till anmälan |
 | ---- | ----- | ------------ | ------------ |
+| 2026-12-01 | 1 | 1 | 0 |
 | 2026-11-30 | 1 | 1 | 0 |
 | 2026-11-29 | 2 | 11 | 0 |
 | 2026-11-28 | 1 | 5 | 0 |
@@ -46,25 +47,24 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 | 2026-11-04 | 3 | 3 | 2 |
 | 2026-11-03 | 1 | 1 | 0 |
 | 2026-11-02 | 2 | 100 | 1 |
-| 2026-11-01 | 2 | 4 | 2 |
 
 ### Flikar
 
 | Namn | Antal |
 | ---- | ----- |
-| Upptäck | 183 |
+| Upptäck | 181 |
 | Mina prövningar | 42 |
 | Community | 40 |
 | AI-prövning | 28 |
-| Historik | 27 |
+| Historik | 26 |
 | Profil | 7 |
 
 ### Händelser
 
 | Namn | Antal |
 | ---- | ----- |
-| Prövning öppnad | 109 |
-| Till anmälan | 36 |
+| Prövning öppnad | 106 |
+| Till anmälan | 34 |
 | AI-fråga ställd | 6 |
 | Kalenderfil hämtad | 2 |
 | Prövning sparad | 2 |
@@ -74,13 +74,13 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 
 | Namn | Antal |
 | ---- | ----- |
-| Stockholm | 48 |
+| Stockholm | 46 |
 | Sollentuna | 26 |
 | Södertälje | 19 |
-| Örebro | 11 |
 | Laholm | 10 |
+| Örebro | 10 |
 | Göteborg | 9 |
-| Eskilstuna | 7 |
+| Eskilstuna | 5 |
 | Malmö | 4 |
 | Hudiksvall | 2 |
 | Linköping | 2 |
@@ -89,10 +89,10 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 
 | Namn | Antal |
 | ---- | ----- |
-| Flera ämnen | 33 |
+| Flera ämnen | 32 |
 | Matematik | 29 |
 | Engelska | 15 |
-| Fysik | 14 |
+| Fysik | 12 |
 | Kemi | 11 |
 | Naturkunskap | 2 |
 | Samhällskunskap | 2 |
@@ -108,4 +108,4 @@ besök går inte att skilja åt ens i råtabellen, och "besök" räknas en gång
 webbläsarsession utan något som följer med till nästa. Statistiken finns bara för dem som
 sagt ja i appens samtyckesruta.
 
-<sub>Uppdaterad 2026-11-30T11:48:58.598Z.</sub>
+<sub>Uppdaterad 2026-12-01T19:30:11.968Z.</sub>
