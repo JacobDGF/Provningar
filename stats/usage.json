@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-01T19:30:11.968Z",
+  "uppdaterad": "2026-12-03T00:39:35.262Z",
   "dagar": {
     "2026-09-11": {
       "besök": 4,
@@ -1886,6 +1886,26 @@
       "kommuner": {},
       "ämnen": {},
       "kurser": {}
+    },
+    "2026-12-02": {
+      "besök": 2,
+      "sidvisningar": {
+        "/ai": 1,
+        "/discover": 3
+      },
+      "händelser": {
+        "Prövning öppnad": 1,
+        "Till anmälan": 1
+      },
+      "kommuner": {
+        "Eskilstuna": 2
+      },
+      "ämnen": {
+        "Flera ämnen": 1
+      },
+      "kurser": {
+        "Varierar": 2
+      }
     }
   }
 }
