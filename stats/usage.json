@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-04T03:17:42.330Z",
+  "uppdaterad": "2026-12-05T10:52:19.639Z",
   "dagar": {
     "2026-09-11": {
       "besök": 4,
@@ -1928,16 +1928,46 @@
       }
     },
     "2026-12-04": {
+      "besök": 3,
+      "sidvisningar": {
+        "/community": 2,
+        "/discover": 3,
+        "/exams": 1,
+        "/history": 1
+      },
+      "händelser": {
+        "Prövning öppnad": 4
+      },
+      "kommuner": {
+        "Stockholm": 4
+      },
+      "ämnen": {
+        "Moderna språk": 4
+      },
+      "kurser": {
+        "MODARA03": 2,
+        "MODARA01": 1,
+        "MODARA04": 1
+      }
+    },
+    "2026-12-05": {
       "besök": 1,
       "sidvisningar": {
-        "/community": 1,
-        "/discover": 1,
-        "/exams": 1
+        "/discover": 1
       },
-      "händelser": {},
-      "kommuner": {},
-      "ämnen": {},
-      "kurser": {}
+      "händelser": {
+        "Prövning öppnad": 1,
+        "Till anmälan": 2
+      },
+      "kommuner": {
+        "Sollentuna": 3
+      },
+      "ämnen": {
+        "Flera ämnen": 1
+      },
+      "kurser": {
+        "Varierar": 3
+      }
     }
   }
 }
