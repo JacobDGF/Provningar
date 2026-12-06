@@ -8,17 +8,17 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 **Filen är genererad.** Ändringar här skrivs över vid nästa körning; räkningen ändras i
 `collector/worker.js` och i `src/lib/analytics.ts`.
 
-## Senaste 30 dygnen (t.o.m. 2026-12-05)
+## Senaste 30 dygnen (t.o.m. 2026-12-06)
 
 | Besök | Sidvisningar | Till anmälan |
 | ----- | ------------ | ------------ |
-| 78 | 215 | 30 |
+| 77 | 212 | 28 |
 
 ### Per dygn
 
 | Dygn | Besök | Sidvisningar | Till anmälan |
 | ---- | ----- | ------------ | ------------ |
-| 2026-12-05 | 1 | 1 | 2 |
+| 2026-12-05 | 2 | 2 | 2 |
 | 2026-12-04 | 3 | 7 | 0 |
 | 2026-12-03 | 1 | 3 | 0 |
 | 2026-12-02 | 2 | 4 | 1 |
@@ -46,15 +46,14 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 | 2026-11-09 | 2 | 10 | 2 |
 | 2026-11-08 | 1 | 1 | 0 |
 | 2026-11-07 | 1 | 1 | 0 |
-| 2026-11-06 | 2 | 4 | 2 |
 
 ### Flikar
 
 | Namn | Antal |
 | ---- | ----- |
-| Upptäck | 156 |
-| Mina prövningar | 19 |
-| Community | 17 |
+| Upptäck | 155 |
+| Mina prövningar | 18 |
+| Community | 16 |
 | AI-prövning | 10 |
 | Historik | 10 |
 | Profil | 3 |
@@ -63,8 +62,8 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 
 | Namn | Antal |
 | ---- | ----- |
-| Prövning öppnad | 91 |
-| Till anmälan | 30 |
+| Prövning öppnad | 89 |
+| Till anmälan | 28 |
 | AI-fråga ställd | 5 |
 | Kalenderfil hämtad | 2 |
 | Prövning sparad | 2 |
@@ -74,12 +73,12 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 
 | Namn | Antal |
 | ---- | ----- |
-| Stockholm | 38 |
+| Stockholm | 36 |
 | Sollentuna | 23 |
 | Södertälje | 17 |
 | Göteborg | 9 |
 | Örebro | 9 |
-| Laholm | 8 |
+| Laholm | 6 |
 | Eskilstuna | 5 |
 | Malmö | 4 |
 | Hudiksvall | 2 |
@@ -89,8 +88,8 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 
 | Namn | Antal |
 | ---- | ----- |
-| Flera ämnen | 27 |
-| Matematik | 19 |
+| Flera ämnen | 26 |
+| Matematik | 18 |
 | Engelska | 14 |
 | Fysik | 11 |
 | Kemi | 9 |
@@ -108,4 +107,4 @@ besök går inte att skilja åt ens i råtabellen, och "besök" räknas en gång
 webbläsarsession utan något som följer med till nästa. Statistiken finns bara för dem som
 sagt ja i appens samtyckesruta.
 
-<sub>Uppdaterad 2026-12-05T10:52:19.639Z.</sub>
+<sub>Uppdaterad 2026-12-06T10:31:08.405Z.</sub>

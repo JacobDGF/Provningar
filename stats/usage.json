@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-05T10:52:19.639Z",
+  "uppdaterad": "2026-12-06T10:31:08.405Z",
   "dagar": {
     "2026-09-11": {
       "besök": 4,
@@ -1951,9 +1951,9 @@
       }
     },
     "2026-12-05": {
-      "besök": 1,
+      "besök": 2,
       "sidvisningar": {
-        "/discover": 1
+        "/discover": 2
       },
       "händelser": {
         "Prövning öppnad": 1,
