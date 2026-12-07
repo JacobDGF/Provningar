@@ -8,7 +8,7 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 **Filen är genererad.** Ändringar här skrivs över vid nästa körning; räkningen ändras i
 `collector/worker.js` och i `src/lib/analytics.ts`.
 
-## Senaste 30 dygnen (t.o.m. 2026-12-06)
+## Senaste 30 dygnen (t.o.m. 2026-12-07)
 
 | Besök | Sidvisningar | Till anmälan |
 | ----- | ------------ | ------------ |
@@ -18,6 +18,7 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 
 | Dygn | Besök | Sidvisningar | Till anmälan |
 | ---- | ----- | ------------ | ------------ |
+| 2026-12-06 | 1 | 1 | 0 |
 | 2026-12-05 | 2 | 2 | 2 |
 | 2026-12-04 | 3 | 7 | 0 |
 | 2026-12-03 | 1 | 3 | 0 |
@@ -45,7 +46,6 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 | 2026-11-10 | 6 | 15 | 1 |
 | 2026-11-09 | 2 | 10 | 2 |
 | 2026-11-08 | 1 | 1 | 0 |
-| 2026-11-07 | 1 | 1 | 0 |
 
 ### Flikar
 
@@ -107,4 +107,4 @@ besök går inte att skilja åt ens i råtabellen, och "besök" räknas en gång
 webbläsarsession utan något som följer med till nästa. Statistiken finns bara för dem som
 sagt ja i appens samtyckesruta.
 
-<sub>Uppdaterad 2026-12-06T10:31:08.405Z.</sub>
+<sub>Uppdaterad 2026-12-07T11:43:37.064Z.</sub>
