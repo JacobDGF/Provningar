@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-07T11:43:37.064Z",
+  "uppdaterad": "2026-12-08T13:23:38.326Z",
   "dagar": {
     "2026-09-11": {
       "besök": 4,
@@ -1978,6 +1978,60 @@
       "kommuner": {},
       "ämnen": {},
       "kurser": {}
+    },
+    "2026-12-07": {
+      "besök": 1,
+      "sidvisningar": {
+        "/discover": 2
+      },
+      "händelser": {
+        "Prövning öppnad": 1
+      },
+      "kommuner": {
+        "Stockholm": 1
+      },
+      "ämnen": {
+        "Svenska som andraspråk": 1
+      },
+      "kurser": {
+        "SVASVA03": 1
+      }
+    },
+    "2026-12-08": {
+      "besök": 0,
+      "sidvisningar": {
+        "/ai": 1,
+        "/community": 1,
+        "/discover": 4,
+        "/exams": 1,
+        "/history": 1
+      },
+      "händelser": {
+        "Prövning öppnad": 14,
+        "Till anmälan": 4
+      },
+      "kommuner": {
+        "Södertälje": 1,
+        "Stockholm": 5,
+        "Laholm": 1,
+        "Sollentuna": 3,
+        "Hudiksvall": 2,
+        "Vetlanda": 1,
+        "Solna": 1,
+        "Kalmar": 2,
+        "Tyresö": 2
+      },
+      "ämnen": {
+        "Engelska": 1,
+        "Fysik": 2,
+        "Kemi": 2,
+        "Flera ämnen": 9
+      },
+      "kurser": {
+        "Varierar": 13,
+        "FYSFYS02": 3,
+        "KEMKEM01": 2
+      }
     }
   }
 }
