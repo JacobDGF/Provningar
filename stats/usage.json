@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-08T13:23:38.326Z",
+  "uppdaterad": "2026-12-09T15:01:29.227Z",
   "dagar": {
     "2026-09-11": {
       "besök": 4,
@@ -2031,6 +2031,24 @@
         "Varierar": 13,
         "FYSFYS02": 3,
         "KEMKEM01": 2
+      }
+    },
+    "2026-12-09": {
+      "besök": 1,
+      "sidvisningar": {
+        "/discover": 1
+      },
+      "händelser": {
+        "Prövning öppnad": 1
+      },
+      "kommuner": {
+        "Helsingborg": 1
+      },
+      "ämnen": {
+        "Matematik": 1
+      },
+      "kurser": {
+        "MATMAT02b": 1
       }
     }
   }
