@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-09T15:01:29.227Z",
+  "uppdaterad": "2026-12-10T16:57:18.355Z",
   "dagar": {
     "2026-09-11": {
       "besök": 4,
@@ -2034,21 +2034,65 @@
       }
     },
     "2026-12-09": {
-      "besök": 1,
+      "besök": 3,
       "sidvisningar": {
-        "/discover": 1
+        "/discover": 4,
+        "/exams": 1
       },
       "händelser": {
-        "Prövning öppnad": 1
+        "Prövning öppnad": 17,
+        "Till anmälan": 9
       },
       "kommuner": {
-        "Helsingborg": 1
+        "Helsingborg": 1,
+        "Upplands Väsby": 1,
+        "Stockholm": 3,
+        "Laholm": 8,
+        "Sollentuna": 3,
+        "Södertälje": 3,
+        "Vetlanda": 3,
+        "Hudiksvall": 4
       },
       "ämnen": {
-        "Matematik": 1
+        "Matematik": 2,
+        "Fysik": 2,
+        "Flera ämnen": 11,
+        "Engelska": 2
       },
       "kurser": {
-        "MATMAT02b": 1
+        "MATMAT02b": 2,
+        "FYSFYS01a": 1,
+        "FYSFYS02": 2,
+        "Varierar": 21
+      }
+    },
+    "2026-12-10": {
+      "besök": 4,
+      "sidvisningar": {
+        "/ai": 3,
+        "/community": 2,
+        "/discover": 8,
+        "/exams": 3,
+        "/history": 1
+      },
+      "händelser": {
+        "Prövning öppnad": 4,
+        "Till anmälan": 2
+      },
+      "kommuner": {
+        "Stockholm": 3,
+        "Sollentuna": 2,
+        "Vetlanda": 1
+      },
+      "ämnen": {
+        "Svenska": 1,
+        "Flera ämnen": 2,
+        "Moderna språk": 1
+      },
+      "kurser": {
+        "SVESVE02": 1,
+        "Varierar": 3,
+        "MODARA04": 2
       }
     }
   }
