@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-10T16:57:18.355Z",
+  "uppdaterad": "2026-12-11T18:20:00.141Z",
   "dagar": {
     "2026-09-11": {
       "besök": 4,
@@ -2067,11 +2067,11 @@
       }
     },
     "2026-12-10": {
-      "besök": 4,
+      "besök": 5,
       "sidvisningar": {
         "/ai": 3,
         "/community": 2,
-        "/discover": 8,
+        "/discover": 9,
         "/exams": 3,
         "/history": 1
       },
@@ -2094,6 +2094,16 @@
         "Varierar": 3,
         "MODARA04": 2
       }
+    },
+    "2026-12-11": {
+      "besök": 1,
+      "sidvisningar": {
+        "/discover": 1
+      },
+      "händelser": {},
+      "kommuner": {},
+      "ämnen": {},
+      "kurser": {}
     }
   }
 }
