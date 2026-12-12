@@ -8,11 +8,11 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 **Filen är genererad.** Ändringar här skrivs över vid nästa körning; räkningen ändras i
 `collector/worker.js` och i `src/lib/analytics.ts`.
 
-## Senaste 30 dygnen (t.o.m. 2026-12-11)
+## Senaste 30 dygnen (t.o.m. 2026-12-12)
 
 | Besök | Sidvisningar | Till anmälan |
 | ----- | ------------ | ------------ |
-| 75 | 206 | 40 |
+| 70 | 174 | 40 |
 
 ### Per dygn
 
@@ -46,24 +46,23 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 | 2026-11-15 | 3 | 5 | 4 |
 | 2026-11-14 | 2 | 7 | 1 |
 | 2026-11-13 | 4 | 6 | 0 |
-| 2026-11-12 | 5 | 32 | 0 |
 
 ### Flikar
 
 | Namn | Antal |
 | ---- | ----- |
-| Upptäck | 154 |
-| Community | 15 |
+| Upptäck | 124 |
 | Mina prövningar | 15 |
+| Community | 14 |
 | AI-prövning | 10 |
-| Historik | 9 |
+| Historik | 8 |
 | Profil | 3 |
 
 ### Händelser
 
 | Namn | Antal |
 | ---- | ----- |
-| Prövning öppnad | 88 |
+| Prövning öppnad | 86 |
 | Till anmälan | 40 |
 | AI-fråga ställd | 4 |
 | Kalenderfil hämtad | 2 |
@@ -77,11 +76,11 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 | Stockholm | 37 |
 | Sollentuna | 27 |
 | Södertälje | 20 |
-| Laholm | 14 |
+| Laholm | 13 |
 | Hudiksvall | 6 |
 | Eskilstuna | 5 |
-| Göteborg | 5 |
 | Vetlanda | 5 |
+| Göteborg | 4 |
 | Örebro | 3 |
 | Kalmar | 2 |
 
@@ -89,14 +88,14 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 
 | Namn | Antal |
 | ---- | ----- |
-| Flera ämnen | 41 |
+| Flera ämnen | 40 |
 | Engelska | 16 |
 | Matematik | 12 |
 | Fysik | 6 |
 | Moderna språk | 6 |
 | Kemi | 3 |
 | Svenska | 3 |
-| Samhällskunskap | 2 |
+| Samhällskunskap | 1 |
 | Svenska för invandrare | 1 |
 | Svenska som andraspråk | 1 |
 
@@ -108,4 +107,4 @@ besök går inte att skilja åt ens i råtabellen, och "besök" räknas en gång
 webbläsarsession utan något som följer med till nästa. Statistiken finns bara för dem som
 sagt ja i appens samtyckesruta.
 
-<sub>Uppdaterad 2026-12-11T18:20:00.141Z.</sub>
+<sub>Uppdaterad 2026-12-12T16:59:12.031Z.</sub>
