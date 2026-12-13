@@ -8,16 +8,17 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 **Filen är genererad.** Ändringar här skrivs över vid nästa körning; räkningen ändras i
 `collector/worker.js` och i `src/lib/analytics.ts`.
 
-## Senaste 30 dygnen (t.o.m. 2026-12-12)
+## Senaste 30 dygnen (t.o.m. 2026-12-13)
 
 | Besök | Sidvisningar | Till anmälan |
 | ----- | ------------ | ------------ |
-| 70 | 174 | 40 |
+| 67 | 169 | 40 |
 
 ### Per dygn
 
 | Dygn | Besök | Sidvisningar | Till anmälan |
 | ---- | ----- | ------------ | ------------ |
+| 2026-12-13 | 1 | 1 | 0 |
 | 2026-12-11 | 1 | 1 | 0 |
 | 2026-12-10 | 5 | 18 | 2 |
 | 2026-12-09 | 3 | 5 | 9 |
@@ -45,16 +46,15 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 | 2026-11-16 | 1 | 1 | 1 |
 | 2026-11-15 | 3 | 5 | 4 |
 | 2026-11-14 | 2 | 7 | 1 |
-| 2026-11-13 | 4 | 6 | 0 |
 
 ### Flikar
 
 | Namn | Antal |
 | ---- | ----- |
-| Upptäck | 124 |
+| Upptäck | 120 |
 | Mina prövningar | 15 |
 | Community | 14 |
-| AI-prövning | 10 |
+| AI-prövning | 9 |
 | Historik | 8 |
 | Profil | 3 |
 
@@ -62,9 +62,9 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 
 | Namn | Antal |
 | ---- | ----- |
-| Prövning öppnad | 86 |
+| Prövning öppnad | 85 |
 | Till anmälan | 40 |
-| AI-fråga ställd | 4 |
+| AI-fråga ställd | 3 |
 | Kalenderfil hämtad | 2 |
 | Prövning sparad | 2 |
 | Bevakning skapad | 1 |
@@ -81,15 +81,15 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 | Eskilstuna | 5 |
 | Vetlanda | 5 |
 | Göteborg | 4 |
-| Örebro | 3 |
 | Kalmar | 2 |
+| Örebro | 2 |
 
 ### Ämnen
 
 | Namn | Antal |
 | ---- | ----- |
 | Flera ämnen | 40 |
-| Engelska | 16 |
+| Engelska | 15 |
 | Matematik | 12 |
 | Fysik | 6 |
 | Moderna språk | 6 |
@@ -107,4 +107,4 @@ besök går inte att skilja åt ens i råtabellen, och "besök" räknas en gång
 webbläsarsession utan något som följer med till nästa. Statistiken finns bara för dem som
 sagt ja i appens samtyckesruta.
 
-<sub>Uppdaterad 2026-12-12T16:59:12.031Z.</sub>
+<sub>Uppdaterad 2026-12-13T16:09:01.160Z.</sub>
