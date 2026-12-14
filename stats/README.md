@@ -8,17 +8,18 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 **Filen är genererad.** Ändringar här skrivs över vid nästa körning; räkningen ändras i
 `collector/worker.js` och i `src/lib/analytics.ts`.
 
-## Senaste 30 dygnen (t.o.m. 2026-12-13)
+## Senaste 30 dygnen (t.o.m. 2026-12-14)
 
 | Besök | Sidvisningar | Till anmälan |
 | ----- | ------------ | ------------ |
-| 67 | 169 | 40 |
+| 71 | 172 | 42 |
 
 ### Per dygn
 
 | Dygn | Besök | Sidvisningar | Till anmälan |
 | ---- | ----- | ------------ | ------------ |
-| 2026-12-13 | 1 | 1 | 0 |
+| 2026-12-14 | 5 | 9 | 3 |
+| 2026-12-13 | 2 | 2 | 0 |
 | 2026-12-11 | 1 | 1 | 0 |
 | 2026-12-10 | 5 | 18 | 2 |
 | 2026-12-09 | 3 | 5 | 9 |
@@ -45,15 +46,14 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 | 2026-11-17 | 4 | 9 | 1 |
 | 2026-11-16 | 1 | 1 | 1 |
 | 2026-11-15 | 3 | 5 | 4 |
-| 2026-11-14 | 2 | 7 | 1 |
 
 ### Flikar
 
 | Namn | Antal |
 | ---- | ----- |
-| Upptäck | 120 |
+| Upptäck | 124 |
 | Mina prövningar | 15 |
-| Community | 14 |
+| Community | 13 |
 | AI-prövning | 9 |
 | Historik | 8 |
 | Profil | 3 |
@@ -62,8 +62,8 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 
 | Namn | Antal |
 | ---- | ----- |
-| Prövning öppnad | 85 |
-| Till anmälan | 40 |
+| Prövning öppnad | 89 |
+| Till anmälan | 42 |
 | AI-fråga ställd | 3 |
 | Kalenderfil hämtad | 2 |
 | Prövning sparad | 2 |
@@ -73,13 +73,13 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 
 | Namn | Antal |
 | ---- | ----- |
-| Stockholm | 37 |
-| Sollentuna | 27 |
+| Stockholm | 42 |
+| Sollentuna | 29 |
 | Södertälje | 20 |
 | Laholm | 13 |
 | Hudiksvall | 6 |
-| Eskilstuna | 5 |
 | Vetlanda | 5 |
+| Eskilstuna | 4 |
 | Göteborg | 4 |
 | Kalmar | 2 |
 | Örebro | 2 |
@@ -91,10 +91,10 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 | Flera ämnen | 40 |
 | Engelska | 15 |
 | Matematik | 12 |
+| Moderna språk | 8 |
 | Fysik | 6 |
-| Moderna språk | 6 |
-| Kemi | 3 |
-| Svenska | 3 |
+| Kemi | 4 |
+| Svenska | 4 |
 | Samhällskunskap | 1 |
 | Svenska för invandrare | 1 |
 | Svenska som andraspråk | 1 |
@@ -107,4 +107,4 @@ besök går inte att skilja åt ens i råtabellen, och "besök" räknas en gång
 webbläsarsession utan något som följer med till nästa. Statistiken finns bara för dem som
 sagt ja i appens samtyckesruta.
 
-<sub>Uppdaterad 2026-12-13T16:09:01.160Z.</sub>
+<sub>Uppdaterad 2026-12-14T17:38:20.256Z.</sub>

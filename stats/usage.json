@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-13T16:09:01.160Z",
+  "uppdaterad": "2026-12-14T17:38:20.256Z",
   "dagar": {
     "2026-09-11": {
       "besök": 4,
@@ -2106,14 +2106,43 @@
       "kurser": {}
     },
     "2026-12-13": {
-      "besök": 1,
+      "besök": 2,
       "sidvisningar": {
-        "/discover": 1
+        "/discover": 2
       },
       "händelser": {},
       "kommuner": {},
       "ämnen": {},
       "kurser": {}
+    },
+    "2026-12-14": {
+      "besök": 5,
+      "sidvisningar": {
+        "/discover": 8,
+        "/exams": 1
+      },
+      "händelser": {
+        "Prövning öppnad": 6,
+        "Till anmälan": 3
+      },
+      "kommuner": {
+        "Stockholm": 5,
+        "Sollentuna": 2,
+        "Södertälje": 2
+      },
+      "ämnen": {
+        "Kemi": 1,
+        "Svenska": 1,
+        "Moderna språk": 2,
+        "Flera ämnen": 1,
+        "Engelska": 1
+      },
+      "kurser": {
+        "KEMKEM01": 1,
+        "SVERET0": 1,
+        "MODRUS04": 3,
+        "Varierar": 4
+      }
     }
   }
 }
