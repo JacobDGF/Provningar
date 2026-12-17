@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-16T13:33:30.658Z",
+  "uppdaterad": "2026-12-17T08:33:45.367Z",
   "dagar": {
     "2026-09-11": {
       "besök": 4,
@@ -2160,10 +2160,32 @@
       "kurser": {}
     },
     "2026-12-16": {
-      "besök": 2,
+      "besök": 6,
       "sidvisningar": {
-        "/discover": 3,
+        "/community": 1,
+        "/discover": 7,
         "/exams": 1
+      },
+      "händelser": {
+        "Kalenderfil hämtad": 2,
+        "Prövning öppnad": 3,
+        "Till anmälan": 1
+      },
+      "kommuner": {
+        "Sollentuna": 3,
+        "Östersund": 3
+      },
+      "ämnen": {
+        "Flera ämnen": 3
+      },
+      "kurser": {
+        "Varierar": 6
+      }
+    },
+    "2026-12-17": {
+      "besök": 1,
+      "sidvisningar": {
+        "/discover": 1
       },
       "händelser": {},
       "kommuner": {},
