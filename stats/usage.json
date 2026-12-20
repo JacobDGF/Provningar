@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-19T08:02:48.121Z",
+  "uppdaterad": "2026-12-20T08:19:54.527Z",
   "dagar": {
     "2026-09-11": {
       "besök": 4,
@@ -2196,6 +2196,16 @@
       "besök": 1,
       "sidvisningar": {
         "/discover": 1
+      },
+      "händelser": {},
+      "kommuner": {},
+      "ämnen": {},
+      "kurser": {}
+    },
+    "2026-12-20": {
+      "besök": 1,
+      "sidvisningar": {
+        "/discover": 3
       },
       "händelser": {},
       "kommuner": {},

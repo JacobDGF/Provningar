@@ -8,16 +8,17 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 **Filen är genererad.** Ändringar här skrivs över vid nästa körning; räkningen ändras i
 `collector/worker.js` och i `src/lib/analytics.ts`.
 
-## Senaste 30 dygnen (t.o.m. 2026-12-19)
+## Senaste 30 dygnen (t.o.m. 2026-12-20)
 
 | Besök | Sidvisningar | Till anmälan |
 | ----- | ------------ | ------------ |
-| 67 | 157 | 34 |
+| 65 | 157 | 34 |
 
 ### Per dygn
 
 | Dygn | Besök | Sidvisningar | Till anmälan |
 | ---- | ----- | ------------ | ------------ |
+| 2026-12-20 | 1 | 3 | 0 |
 | 2026-12-18 | 1 | 1 | 0 |
 | 2026-12-17 | 1 | 1 | 0 |
 | 2026-12-16 | 6 | 9 | 1 |
@@ -44,7 +45,6 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 | 2026-11-24 | 6 | 6 | 1 |
 | 2026-11-23 | 4 | 14 | 6 |
 | 2026-11-21 | 3 | 5 | 0 |
-| 2026-11-20 | 3 | 3 | 0 |
 
 ### Flikar
 
@@ -61,18 +61,18 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 
 | Namn | Antal |
 | ---- | ----- |
-| Prövning öppnad | 79 |
+| Prövning öppnad | 78 |
 | Till anmälan | 34 |
 | Kalenderfil hämtad | 4 |
 | AI-fråga ställd | 3 |
-| Prövning sparad | 2 |
 | Bevakning skapad | 1 |
+| Prövning sparad | 1 |
 
 ### Kommuner i öppnade prövningar
 
 | Namn | Antal |
 | ---- | ----- |
-| Stockholm | 40 |
+| Stockholm | 38 |
 | Sollentuna | 23 |
 | Laholm | 11 |
 | Södertälje | 10 |
@@ -88,8 +88,8 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 | Namn | Antal |
 | ---- | ----- |
 | Flera ämnen | 36 |
-| Matematik | 11 |
 | Engelska | 10 |
+| Matematik | 9 |
 | Fysik | 7 |
 | Moderna språk | 7 |
 | Kemi | 4 |
@@ -106,4 +106,4 @@ besök går inte att skilja åt ens i råtabellen, och "besök" räknas en gång
 webbläsarsession utan något som följer med till nästa. Statistiken finns bara för dem som
 sagt ja i appens samtyckesruta.
 
-<sub>Uppdaterad 2026-12-19T08:02:48.121Z.</sub>
+<sub>Uppdaterad 2026-12-20T08:19:54.527Z.</sub>
