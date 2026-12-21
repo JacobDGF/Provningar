@@ -8,17 +8,17 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 **Filen är genererad.** Ändringar här skrivs över vid nästa körning; räkningen ändras i
 `collector/worker.js` och i `src/lib/analytics.ts`.
 
-## Senaste 30 dygnen (t.o.m. 2026-12-20)
+## Senaste 30 dygnen (t.o.m. 2026-12-21)
 
 | Besök | Sidvisningar | Till anmälan |
 | ----- | ------------ | ------------ |
-| 65 | 157 | 34 |
+| 64 | 154 | 35 |
 
 ### Per dygn
 
 | Dygn | Besök | Sidvisningar | Till anmälan |
 | ---- | ----- | ------------ | ------------ |
-| 2026-12-20 | 1 | 3 | 0 |
+| 2026-12-20 | 3 | 5 | 1 |
 | 2026-12-18 | 1 | 1 | 0 |
 | 2026-12-17 | 1 | 1 | 0 |
 | 2026-12-16 | 6 | 9 | 1 |
@@ -44,13 +44,12 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 | 2026-11-25 | 1 | 2 | 0 |
 | 2026-11-24 | 6 | 6 | 1 |
 | 2026-11-23 | 4 | 14 | 6 |
-| 2026-11-21 | 3 | 5 | 0 |
 
 ### Flikar
 
 | Namn | Antal |
 | ---- | ----- |
-| Upptäck | 112 |
+| Upptäck | 109 |
 | Mina prövningar | 15 |
 | Community | 13 |
 | AI-prövning | 7 |
@@ -61,8 +60,8 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 
 | Namn | Antal |
 | ---- | ----- |
-| Prövning öppnad | 78 |
-| Till anmälan | 34 |
+| Prövning öppnad | 79 |
+| Till anmälan | 35 |
 | Kalenderfil hämtad | 4 |
 | AI-fråga ställd | 3 |
 | Bevakning skapad | 1 |
@@ -81,13 +80,13 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 | Eskilstuna | 4 |
 | Göteborg | 4 |
 | Östersund | 3 |
-| Kalmar | 2 |
+| Falun | 2 |
 
 ### Ämnen
 
 | Namn | Antal |
 | ---- | ----- |
-| Flera ämnen | 36 |
+| Flera ämnen | 37 |
 | Engelska | 10 |
 | Matematik | 9 |
 | Fysik | 7 |
@@ -106,4 +105,4 @@ besök går inte att skilja åt ens i råtabellen, och "besök" räknas en gång
 webbläsarsession utan något som följer med till nästa. Statistiken finns bara för dem som
 sagt ja i appens samtyckesruta.
 
-<sub>Uppdaterad 2026-12-20T08:19:54.527Z.</sub>
+<sub>Uppdaterad 2026-12-21T09:06:05.679Z.</sub>

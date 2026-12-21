@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-20T08:19:54.527Z",
+  "uppdaterad": "2026-12-21T09:06:05.679Z",
   "dagar": {
     "2026-09-11": {
       "besök": 4,
@@ -2203,14 +2203,23 @@
       "kurser": {}
     },
     "2026-12-20": {
-      "besök": 1,
+      "besök": 3,
       "sidvisningar": {
-        "/discover": 3
+        "/discover": 5
       },
-      "händelser": {},
-      "kommuner": {},
-      "ämnen": {},
-      "kurser": {}
+      "händelser": {
+        "Prövning öppnad": 1,
+        "Till anmälan": 1
+      },
+      "kommuner": {
+        "Falun": 2
+      },
+      "ämnen": {
+        "Flera ämnen": 1
+      },
+      "kurser": {
+        "Varierar": 2
+      }
     }
   }
 }
