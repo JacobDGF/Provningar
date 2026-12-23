@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-22T09:06:18.801Z",
+  "uppdaterad": "2026-12-23T08:52:53.825Z",
   "dagar": {
     "2026-09-11": {
       "besök": 4,
@@ -2219,6 +2219,26 @@
       },
       "kurser": {
         "Varierar": 2
+      }
+    },
+    "2026-12-23": {
+      "besök": 1,
+      "sidvisningar": {
+        "/discover": 3,
+        "/profile": 1
+      },
+      "händelser": {
+        "Prövning öppnad": 1,
+        "Till anmälan": 1
+      },
+      "kommuner": {
+        "Stockholm": 2
+      },
+      "ämnen": {
+        "Fysik": 1
+      },
+      "kurser": {
+        "FYSFYS02": 2
       }
     }
   }

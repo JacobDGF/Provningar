@@ -8,16 +8,17 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 **Filen är genererad.** Ändringar här skrivs över vid nästa körning; räkningen ändras i
 `collector/worker.js` och i `src/lib/analytics.ts`.
 
-## Senaste 30 dygnen (t.o.m. 2026-12-22)
+## Senaste 30 dygnen (t.o.m. 2026-12-23)
 
 | Besök | Sidvisningar | Till anmälan |
 | ----- | ------------ | ------------ |
-| 64 | 154 | 35 |
+| 61 | 144 | 30 |
 
 ### Per dygn
 
 | Dygn | Besök | Sidvisningar | Till anmälan |
 | ---- | ----- | ------------ | ------------ |
+| 2026-12-23 | 1 | 4 | 1 |
 | 2026-12-20 | 3 | 5 | 1 |
 | 2026-12-18 | 1 | 1 | 0 |
 | 2026-12-17 | 1 | 1 | 0 |
@@ -43,56 +44,53 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 | 2026-11-26 | 5 | 18 | 3 |
 | 2026-11-25 | 1 | 2 | 0 |
 | 2026-11-24 | 6 | 6 | 1 |
-| 2026-11-23 | 4 | 14 | 6 |
 
 ### Flikar
 
 | Namn | Antal |
 | ---- | ----- |
-| Upptäck | 109 |
-| Mina prövningar | 15 |
-| Community | 13 |
+| Upptäck | 104 |
+| Mina prövningar | 14 |
+| Community | 11 |
 | AI-prövning | 7 |
-| Historik | 7 |
-| Profil | 3 |
+| Historik | 6 |
+| Profil | 2 |
 
 ### Händelser
 
 | Namn | Antal |
 | ---- | ----- |
-| Prövning öppnad | 79 |
-| Till anmälan | 35 |
+| Prövning öppnad | 70 |
+| Till anmälan | 30 |
 | Kalenderfil hämtad | 4 |
 | AI-fråga ställd | 3 |
-| Bevakning skapad | 1 |
-| Prövning sparad | 1 |
 
 ### Kommuner i öppnade prövningar
 
 | Namn | Antal |
 | ---- | ----- |
-| Stockholm | 38 |
-| Sollentuna | 23 |
-| Laholm | 11 |
-| Södertälje | 10 |
+| Stockholm | 35 |
+| Sollentuna | 21 |
+| Laholm | 9 |
+| Södertälje | 8 |
 | Hudiksvall | 6 |
 | Vetlanda | 5 |
 | Eskilstuna | 4 |
-| Göteborg | 4 |
 | Östersund | 3 |
 | Falun | 2 |
+| Kalmar | 2 |
 
 ### Ämnen
 
 | Namn | Antal |
 | ---- | ----- |
-| Flera ämnen | 37 |
-| Engelska | 10 |
-| Matematik | 9 |
-| Fysik | 7 |
+| Flera ämnen | 34 |
+| Fysik | 8 |
 | Moderna språk | 7 |
-| Kemi | 4 |
+| Matematik | 6 |
+| Engelska | 5 |
 | Svenska | 4 |
+| Kemi | 3 |
 | Samhällskunskap | 1 |
 | Svenska för invandrare | 1 |
 | Svenska som andraspråk | 1 |
@@ -105,4 +103,4 @@ besök går inte att skilja åt ens i råtabellen, och "besök" räknas en gång
 webbläsarsession utan något som följer med till nästa. Statistiken finns bara för dem som
 sagt ja i appens samtyckesruta.
 
-<sub>Uppdaterad 2026-12-22T09:06:18.801Z.</sub>
+<sub>Uppdaterad 2026-12-23T08:52:53.825Z.</sub>
