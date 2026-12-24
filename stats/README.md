@@ -8,11 +8,11 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 **Filen är genererad.** Ändringar här skrivs över vid nästa körning; räkningen ändras i
 `collector/worker.js` och i `src/lib/analytics.ts`.
 
-## Senaste 30 dygnen (t.o.m. 2026-12-23)
+## Senaste 30 dygnen (t.o.m. 2026-12-24)
 
 | Besök | Sidvisningar | Till anmälan |
 | ----- | ------------ | ------------ |
-| 61 | 144 | 30 |
+| 55 | 138 | 29 |
 
 ### Per dygn
 
@@ -43,13 +43,12 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 | 2026-11-27 | 2 | 11 | 1 |
 | 2026-11-26 | 5 | 18 | 3 |
 | 2026-11-25 | 1 | 2 | 0 |
-| 2026-11-24 | 6 | 6 | 1 |
 
 ### Flikar
 
 | Namn | Antal |
 | ---- | ----- |
-| Upptäck | 104 |
+| Upptäck | 98 |
 | Mina prövningar | 14 |
 | Community | 11 |
 | AI-prövning | 7 |
@@ -60,8 +59,8 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 
 | Namn | Antal |
 | ---- | ----- |
-| Prövning öppnad | 70 |
-| Till anmälan | 30 |
+| Prövning öppnad | 68 |
+| Till anmälan | 29 |
 | Kalenderfil hämtad | 4 |
 | AI-fråga ställd | 3 |
 
@@ -69,11 +68,11 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 
 | Namn | Antal |
 | ---- | ----- |
-| Stockholm | 35 |
+| Stockholm | 34 |
 | Sollentuna | 21 |
 | Laholm | 9 |
-| Södertälje | 8 |
 | Hudiksvall | 6 |
+| Södertälje | 6 |
 | Vetlanda | 5 |
 | Eskilstuna | 4 |
 | Östersund | 3 |
@@ -87,8 +86,8 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 | Flera ämnen | 34 |
 | Fysik | 8 |
 | Moderna språk | 7 |
-| Matematik | 6 |
-| Engelska | 5 |
+| Matematik | 5 |
+| Engelska | 4 |
 | Svenska | 4 |
 | Kemi | 3 |
 | Samhällskunskap | 1 |
@@ -103,4 +102,4 @@ besök går inte att skilja åt ens i råtabellen, och "besök" räknas en gång
 webbläsarsession utan något som följer med till nästa. Statistiken finns bara för dem som
 sagt ja i appens samtyckesruta.
 
-<sub>Uppdaterad 2026-12-23T08:52:53.825Z.</sub>
+<sub>Uppdaterad 2026-12-24T08:58:19.628Z.</sub>
