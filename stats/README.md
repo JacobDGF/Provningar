@@ -8,11 +8,11 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 **Filen är genererad.** Ändringar här skrivs över vid nästa körning; räkningen ändras i
 `collector/worker.js` och i `src/lib/analytics.ts`.
 
-## Senaste 30 dygnen (t.o.m. 2026-12-24)
+## Senaste 30 dygnen (t.o.m. 2026-12-25)
 
 | Besök | Sidvisningar | Till anmälan |
 | ----- | ------------ | ------------ |
-| 55 | 138 | 29 |
+| 54 | 136 | 29 |
 
 ### Per dygn
 
@@ -42,13 +42,12 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 | 2026-11-28 | 1 | 5 | 0 |
 | 2026-11-27 | 2 | 11 | 1 |
 | 2026-11-26 | 5 | 18 | 3 |
-| 2026-11-25 | 1 | 2 | 0 |
 
 ### Flikar
 
 | Namn | Antal |
 | ---- | ----- |
-| Upptäck | 98 |
+| Upptäck | 96 |
 | Mina prövningar | 14 |
 | Community | 11 |
 | AI-prövning | 7 |
@@ -59,7 +58,7 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 
 | Namn | Antal |
 | ---- | ----- |
-| Prövning öppnad | 68 |
+| Prövning öppnad | 67 |
 | Till anmälan | 29 |
 | Kalenderfil hämtad | 4 |
 | AI-fråga ställd | 3 |
@@ -90,7 +89,6 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 | Engelska | 4 |
 | Svenska | 4 |
 | Kemi | 3 |
-| Samhällskunskap | 1 |
 | Svenska för invandrare | 1 |
 | Svenska som andraspråk | 1 |
 
@@ -102,4 +100,4 @@ besök går inte att skilja åt ens i råtabellen, och "besök" räknas en gång
 webbläsarsession utan något som följer med till nästa. Statistiken finns bara för dem som
 sagt ja i appens samtyckesruta.
 
-<sub>Uppdaterad 2026-12-24T08:58:19.628Z.</sub>
+<sub>Uppdaterad 2026-12-25T09:09:11.294Z.</sub>
