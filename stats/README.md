@@ -8,11 +8,11 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 **Filen är genererad.** Ändringar här skrivs över vid nästa körning; räkningen ändras i
 `collector/worker.js` och i `src/lib/analytics.ts`.
 
-## Senaste 30 dygnen (t.o.m. 2026-12-25)
+## Senaste 30 dygnen (t.o.m. 2026-12-26)
 
 | Besök | Sidvisningar | Till anmälan |
 | ----- | ------------ | ------------ |
-| 54 | 136 | 29 |
+| 49 | 118 | 26 |
 
 ### Per dygn
 
@@ -41,16 +41,15 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 | 2026-11-29 | 2 | 11 | 0 |
 | 2026-11-28 | 1 | 5 | 0 |
 | 2026-11-27 | 2 | 11 | 1 |
-| 2026-11-26 | 5 | 18 | 3 |
 
 ### Flikar
 
 | Namn | Antal |
 | ---- | ----- |
-| Upptäck | 96 |
-| Mina prövningar | 14 |
+| Upptäck | 82 |
 | Community | 11 |
-| AI-prövning | 7 |
+| Mina prövningar | 11 |
+| AI-prövning | 6 |
 | Historik | 6 |
 | Profil | 2 |
 
@@ -58,22 +57,22 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 
 | Namn | Antal |
 | ---- | ----- |
-| Prövning öppnad | 67 |
-| Till anmälan | 29 |
-| Kalenderfil hämtad | 4 |
+| Prövning öppnad | 61 |
+| Till anmälan | 26 |
 | AI-fråga ställd | 3 |
+| Kalenderfil hämtad | 3 |
 
 ### Kommuner i öppnade prövningar
 
 | Namn | Antal |
 | ---- | ----- |
-| Stockholm | 34 |
-| Sollentuna | 21 |
+| Stockholm | 27 |
+| Sollentuna | 19 |
 | Laholm | 9 |
 | Hudiksvall | 6 |
 | Södertälje | 6 |
 | Vetlanda | 5 |
-| Eskilstuna | 4 |
+| Eskilstuna | 3 |
 | Östersund | 3 |
 | Falun | 2 |
 | Kalmar | 2 |
@@ -82,13 +81,13 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 
 | Namn | Antal |
 | ---- | ----- |
-| Flera ämnen | 34 |
-| Fysik | 8 |
+| Flera ämnen | 32 |
+| Fysik | 7 |
 | Moderna språk | 7 |
-| Matematik | 5 |
 | Engelska | 4 |
 | Svenska | 4 |
 | Kemi | 3 |
+| Matematik | 2 |
 | Svenska för invandrare | 1 |
 | Svenska som andraspråk | 1 |
 
@@ -100,4 +99,4 @@ besök går inte att skilja åt ens i råtabellen, och "besök" räknas en gång
 webbläsarsession utan något som följer med till nästa. Statistiken finns bara för dem som
 sagt ja i appens samtyckesruta.
 
-<sub>Uppdaterad 2026-12-25T09:09:11.294Z.</sub>
+<sub>Uppdaterad 2026-12-26T08:45:58.532Z.</sub>
