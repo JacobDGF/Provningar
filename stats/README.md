@@ -8,11 +8,11 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 **Filen är genererad.** Ändringar här skrivs över vid nästa körning; räkningen ändras i
 `collector/worker.js` och i `src/lib/analytics.ts`.
 
-## Senaste 30 dygnen (t.o.m. 2026-12-28)
+## Senaste 30 dygnen (t.o.m. 2026-12-29)
 
 | Besök | Sidvisningar | Till anmälan |
 | ----- | ------------ | ------------ |
-| 46 | 102 | 25 |
+| 44 | 91 | 25 |
 
 ### Per dygn
 
@@ -38,15 +38,14 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 | 2026-12-02 | 2 | 4 | 1 |
 | 2026-12-01 | 1 | 1 | 0 |
 | 2026-11-30 | 1 | 1 | 0 |
-| 2026-11-29 | 2 | 11 | 0 |
 
 ### Flikar
 
 | Namn | Antal |
 | ---- | ----- |
-| Upptäck | 73 |
-| Community | 10 |
-| Mina prövningar | 9 |
+| Upptäck | 65 |
+| Community | 8 |
+| Mina prövningar | 8 |
 | AI-prövning | 5 |
 | Historik | 4 |
 | Profil | 1 |
@@ -55,16 +54,16 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 
 | Namn | Antal |
 | ---- | ----- |
-| Prövning öppnad | 57 |
+| Prövning öppnad | 56 |
 | Till anmälan | 25 |
-| Kalenderfil hämtad | 3 |
+| Kalenderfil hämtad | 2 |
 
 ### Kommuner i öppnade prövningar
 
 | Namn | Antal |
 | ---- | ----- |
 | Stockholm | 25 |
-| Sollentuna | 19 |
+| Sollentuna | 17 |
 | Laholm | 9 |
 | Hudiksvall | 6 |
 | Södertälje | 6 |
@@ -78,7 +77,7 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 
 | Namn | Antal |
 | ---- | ----- |
-| Flera ämnen | 31 |
+| Flera ämnen | 30 |
 | Fysik | 7 |
 | Moderna språk | 7 |
 | Engelska | 4 |
@@ -95,4 +94,4 @@ besök går inte att skilja åt ens i råtabellen, och "besök" räknas en gång
 webbläsarsession utan något som följer med till nästa. Statistiken finns bara för dem som
 sagt ja i appens samtyckesruta.
 
-<sub>Uppdaterad 2026-12-28T09:55:35.098Z.</sub>
+<sub>Uppdaterad 2026-12-29T09:43:14.724Z.</sub>
