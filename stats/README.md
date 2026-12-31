@@ -8,11 +8,11 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 **Filen är genererad.** Ändringar här skrivs över vid nästa körning; räkningen ändras i
 `collector/worker.js` och i `src/lib/analytics.ts`.
 
-## Senaste 30 dygnen (t.o.m. 2026-12-30)
+## Senaste 30 dygnen (t.o.m. 2026-12-31)
 
 | Besök | Sidvisningar | Till anmälan |
 | ----- | ------------ | ------------ |
-| 43 | 90 | 25 |
+| 42 | 89 | 25 |
 
 ### Per dygn
 
@@ -36,13 +36,12 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 | 2026-12-04 | 3 | 7 | 0 |
 | 2026-12-03 | 1 | 3 | 0 |
 | 2026-12-02 | 2 | 4 | 1 |
-| 2026-12-01 | 1 | 1 | 0 |
 
 ### Flikar
 
 | Namn | Antal |
 | ---- | ----- |
-| Upptäck | 64 |
+| Upptäck | 63 |
 | Community | 8 |
 | Mina prövningar | 8 |
 | AI-prövning | 5 |
@@ -93,4 +92,4 @@ besök går inte att skilja åt ens i råtabellen, och "besök" räknas en gång
 webbläsarsession utan något som följer med till nästa. Statistiken finns bara för dem som
 sagt ja i appens samtyckesruta.
 
-<sub>Uppdaterad 2026-12-30T09:29:42.825Z.</sub>
+<sub>Uppdaterad 2026-12-31T09:33:40.917Z.</sub>
