@@ -8,11 +8,11 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 **Filen är genererad.** Ändringar här skrivs över vid nästa körning; räkningen ändras i
 `collector/worker.js` och i `src/lib/analytics.ts`.
 
-## Senaste 30 dygnen (t.o.m. 2026-12-31)
+## Senaste 30 dygnen (t.o.m. 2027-01-01)
 
 | Besök | Sidvisningar | Till anmälan |
 | ----- | ------------ | ------------ |
-| 42 | 89 | 25 |
+| 40 | 85 | 24 |
 
 ### Per dygn
 
@@ -35,16 +35,15 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 | 2026-12-05 | 2 | 2 | 2 |
 | 2026-12-04 | 3 | 7 | 0 |
 | 2026-12-03 | 1 | 3 | 0 |
-| 2026-12-02 | 2 | 4 | 1 |
 
 ### Flikar
 
 | Namn | Antal |
 | ---- | ----- |
-| Upptäck | 63 |
+| Upptäck | 60 |
 | Community | 8 |
 | Mina prövningar | 8 |
-| AI-prövning | 5 |
+| AI-prövning | 4 |
 | Historik | 4 |
 | Profil | 1 |
 
@@ -52,8 +51,8 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 
 | Namn | Antal |
 | ---- | ----- |
-| Prövning öppnad | 56 |
-| Till anmälan | 25 |
+| Prövning öppnad | 55 |
+| Till anmälan | 24 |
 | Kalenderfil hämtad | 2 |
 
 ### Kommuner i öppnade prövningar
@@ -67,15 +66,15 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 | Södertälje | 6 |
 | Vetlanda | 5 |
 | Östersund | 3 |
-| Eskilstuna | 2 |
 | Falun | 2 |
 | Kalmar | 2 |
+| Tyresö | 2 |
 
 ### Ämnen
 
 | Namn | Antal |
 | ---- | ----- |
-| Flera ämnen | 30 |
+| Flera ämnen | 29 |
 | Fysik | 7 |
 | Moderna språk | 7 |
 | Engelska | 4 |
@@ -92,4 +91,4 @@ besök går inte att skilja åt ens i råtabellen, och "besök" räknas en gång
 webbläsarsession utan något som följer med till nästa. Statistiken finns bara för dem som
 sagt ja i appens samtyckesruta.
 
-<sub>Uppdaterad 2026-12-31T09:33:40.917Z.</sub>
+<sub>Uppdaterad 2027-01-01T09:54:02.609Z.</sub>
