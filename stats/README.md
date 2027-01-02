@@ -8,16 +8,17 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 **Filen är genererad.** Ändringar här skrivs över vid nästa körning; räkningen ändras i
 `collector/worker.js` och i `src/lib/analytics.ts`.
 
-## Senaste 30 dygnen (t.o.m. 2027-01-01)
+## Senaste 30 dygnen (t.o.m. 2027-01-02)
 
 | Besök | Sidvisningar | Till anmälan |
 | ----- | ------------ | ------------ |
-| 40 | 85 | 24 |
+| 39 | 82 | 25 |
 
 ### Per dygn
 
 | Dygn | Besök | Sidvisningar | Till anmälan |
 | ---- | ----- | ------------ | ------------ |
+| 2027-01-01 | 0 | 0 | 1 |
 | 2026-12-23 | 1 | 4 | 1 |
 | 2026-12-20 | 3 | 5 | 1 |
 | 2026-12-18 | 1 | 1 | 0 |
@@ -34,17 +35,16 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 | 2026-12-06 | 1 | 1 | 0 |
 | 2026-12-05 | 2 | 2 | 2 |
 | 2026-12-04 | 3 | 7 | 0 |
-| 2026-12-03 | 1 | 3 | 0 |
 
 ### Flikar
 
 | Namn | Antal |
 | ---- | ----- |
-| Upptäck | 60 |
-| Community | 8 |
+| Upptäck | 59 |
 | Mina prövningar | 8 |
+| Community | 7 |
 | AI-prövning | 4 |
-| Historik | 4 |
+| Historik | 3 |
 | Profil | 1 |
 
 ### Händelser
@@ -52,15 +52,15 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 | Namn | Antal |
 | ---- | ----- |
 | Prövning öppnad | 55 |
-| Till anmälan | 24 |
+| Till anmälan | 25 |
 | Kalenderfil hämtad | 2 |
 
 ### Kommuner i öppnade prövningar
 
 | Namn | Antal |
 | ---- | ----- |
-| Stockholm | 25 |
-| Sollentuna | 17 |
+| Stockholm | 27 |
+| Sollentuna | 16 |
 | Laholm | 9 |
 | Hudiksvall | 6 |
 | Södertälje | 6 |
@@ -74,8 +74,8 @@ finns ingen instrumentpanel någon annanstans, och ingen tredje part som ser bes
 
 | Namn | Antal |
 | ---- | ----- |
-| Flera ämnen | 29 |
-| Fysik | 7 |
+| Flera ämnen | 28 |
+| Fysik | 8 |
 | Moderna språk | 7 |
 | Engelska | 4 |
 | Kemi | 3 |
@@ -91,4 +91,4 @@ besök går inte att skilja åt ens i råtabellen, och "besök" räknas en gång
 webbläsarsession utan något som följer med till nästa. Statistiken finns bara för dem som
 sagt ja i appens samtyckesruta.
 
-<sub>Uppdaterad 2027-01-01T09:54:02.609Z.</sub>
+<sub>Uppdaterad 2027-01-02T09:17:44.077Z.</sub>
